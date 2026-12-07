@@ -1,3 +1,5 @@
+
+
 # Final Project - Ziqiu Wang
 
 ### Design Doc
@@ -71,6 +73,7 @@ The live demo is [here](https://ziqiu-wang.github.io/final-project/). The user c
 
 I was essentially able to complete all tasks for Milestone 1 planned in the design doc, as well as most of Milestone 2 tasks, except for the WebGPU rendering part.
 
+<img width="1104" height="1018" alt="image" src="https://github.com/user-attachments/assets/1a8f2fd3-4541-4e51-b6ed-df36b9d0daf6" />
 
 ### Milestone 2
 
@@ -80,7 +83,7 @@ For this milestone, I focused on completing the rendering part so the board woul
 
 I had completed all of my original goals by Milestone 2. You can try the generator live [here](https://ziqiu-wang.github.io/final-project/). Here is a short video showing the generation tool and a quick floor run:
 
-
+https://youtube.com/shorts/3UZMRSAyiIY?si=K9wW1h5PQGluuz25
 
 ### Postmortem
 
